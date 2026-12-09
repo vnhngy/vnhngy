@@ -9,4 +9,6 @@ Persönliche Auto-Startseite als Web-App (gleiche Oberfläche wie die Android-Ap
 - Nur in der Android-App: Widget, Preis-Alarm im Hintergrund, Erinnerungen, Bluetooth-Start.
 
 Dateien: `index.html` (alles in einer Datei), `manifest.webmanifest` + Icons (Home-Bildschirm),
-`sw.js` (Offline-Speicher).
+`sw.js` (Offline-Speicher),
+`ocr/` (Texterkennung für Belege im Browser: tesseract.js 5.1.1 und tesseract.js-core 5.1.1, Apache-Lizenz 2.0,
+deutsche Sprachdaten aus tessdata_fast, Apache-Lizenz 2.0 – Lizenztexte liegen im Ordner).
