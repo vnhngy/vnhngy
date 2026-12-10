@@ -1,5 +1,5 @@
 /* Mein Auto – Offline-Speicher: zeigt sofort die gespeicherte Version und holt im Hintergrund die neueste */
-const CACHE = 'meinauto-v83';
+const CACHE = 'meinauto-v84';
 // Texterkennung (tesseract.js, etwa 5 MB): eigener Speicher, der bei App-Updates erhalten bleibt
 const OCRC = 'meinauto-ocr-5.1.1';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
